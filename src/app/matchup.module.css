@@ -1,0 +1,230 @@
+.page {
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+/* Scoreboard band */
+.board {
+  background: var(--scoreboard);
+  color: var(--on-scoreboard);
+  padding: var(--space-4) var(--space-4) 20px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+.boardTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.boardMuted {
+  color: var(--scoreboard-muted);
+  font-size: 14px;
+  line-height: 20px;
+}
+.boardTitle {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 26px;
+  line-height: 30px;
+  font-weight: 800;
+  letter-spacing: 0;
+}
+.teams {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-4);
+}
+.team {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.teamRight {
+  align-items: flex-end;
+  text-align: right;
+}
+.you {
+  align-self: flex-start;
+  background: var(--crown);
+  color: var(--on-crown);
+  font-size: 13px;
+  line-height: 18px;
+  font-weight: 700;
+  padding: 0 6px;
+  border-radius: var(--radius-sm);
+  letter-spacing: 0.04em;
+}
+.spacer {
+  height: 18px;
+}
+.teamName {
+  font-family: var(--font-display);
+  font-size: 22px;
+  line-height: 26px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.score {
+  font-family: var(--font-display);
+  font-size: 48px;
+  line-height: 50px;
+  font-weight: 800;
+  letter-spacing: 0;
+  font-variant-numeric: tabular-nums;
+}
+.proj b {
+  color: var(--on-scoreboard);
+}
+
+/* Sub alert */
+.alert {
+  margin: var(--space-4) var(--space-4) 0;
+  background: var(--status-out-soft);
+  border-radius: var(--radius-lg);
+  padding: var(--space-4);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.alertTop {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-2);
+  font-family: var(--font-display);
+  font-weight: 800;
+  color: var(--status-out);
+  letter-spacing: 0;
+}
+.alertKicker {
+  font-size: 16px;
+  letter-spacing: 0.04em;
+}
+.alertTime {
+  font-size: 18px;
+  font-variant-numeric: tabular-nums;
+}
+.alertTitle {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 24px;
+  line-height: 28px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.alertBody {
+  margin: 0;
+  font-size: 16px;
+  line-height: 23px;
+}
+.primaryButton {
+  min-height: 52px;
+  border: 0;
+  border-radius: var(--radius-md);
+  background: var(--realm);
+  color: var(--on-realm);
+  font-size: 17px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* Starters */
+.card {
+  margin: var(--space-4);
+  background: var(--surface-200);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+.cardHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-3) var(--space-4);
+}
+.cardTitle {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 21px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-height: 60px;
+  padding: 0 var(--space-4);
+  border-top: 1px solid var(--line);
+}
+.row:nth-child(odd) {
+  background: var(--surface-300);
+}
+.pos {
+  width: 40px;
+  flex-shrink: 0;
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--ink-muted);
+  letter-spacing: 0;
+}
+.who {
+  flex-grow: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.name {
+  font-weight: 600;
+}
+.meta {
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--ink-muted);
+}
+.pts {
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+.badge {
+  display: inline-flex;
+  align-items: center;
+  height: 22px;
+  padding: 0 7px;
+  margin-left: 6px;
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  font-weight: 600;
+  vertical-align: 2px;
+}
+.badgeOut {
+  background: var(--status-out-soft);
+  color: var(--status-out);
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+.badgeQ {
+  background: var(--status-questionable-soft);
+  color: var(--status-questionable);
+}
+.badgeSub {
+  background: var(--realm-soft);
+  color: var(--realm);
+}
+
+@media (min-width: 900px) {
+  .board {
+    padding: var(--space-6) var(--space-8);
+  }
+  .score {
+    font-size: 72px;
+    line-height: 72px;
+  }
+  .alert,
+  .card {
+    margin-inline: var(--space-8);
+  }
+}

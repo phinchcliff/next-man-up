@@ -1,0 +1,103 @@
+/* Next Man Up design tokens, generated from the design system's tokens.json.
+   Light is the default; dark follows the device setting or data-theme="dark". */
+:root {
+  --surface-100: #F2F5F4;
+  --surface-200: #FFFFFF;
+  --surface-300: #E7ECEA;
+  --line: #D3DBD8;
+  --line-strong: #7C8985;
+  --ink: #121917;
+  --ink-muted: #4C5753;
+  --realm: #047857;
+  --realm-soft: #D1FAE5;
+  --on-realm: #FFFFFF;
+  --scoreboard: #0B2E25;
+  --on-scoreboard: #FFFFFF;
+  --scoreboard-muted: #A7C4BA;
+  --crown: #F5B700;
+  --on-crown: #121917;
+  --crown-soft: #FEF3C7;
+  --win: #1D4ED8;
+  --win-soft: #DBEAFE;
+  --loss: #C2410C;
+  --loss-soft: #FFEDD5;
+  --status-out: #C81E1E;
+  --status-out-soft: #FEE2E2;
+  --status-questionable: #8A5A00;
+  --status-questionable-soft: #FEF3C7;
+  --focus: #1D4ED8;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --tap-min: 48px;
+  --row-height: 56px;
+  --font-sans: Barlow, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Barlow Condensed", "Arial Narrow", system-ui, sans-serif;
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --surface-100: #0B1210;
+    --surface-200: #131C19;
+    --surface-300: #1C2723;
+    --line: #2A3833;
+    --line-strong: #66766F;
+    --ink: #EEF2F0;
+    --ink-muted: #A3B0AB;
+    --realm: #34D399;
+    --realm-soft: #0F3B2E;
+    --on-realm: #04140E;
+    --scoreboard: #123528;
+    --on-scoreboard: #FFFFFF;
+    --scoreboard-muted: #9FC3B5;
+    --crown: #FFC83D;
+    --on-crown: #0B1210;
+    --crown-soft: #3A2E0A;
+    --win: #60A5FA;
+    --win-soft: #142C4D;
+    --loss: #FB923C;
+    --loss-soft: #3D2210;
+    --status-out: #F87171;
+    --status-out-soft: #3F1A1A;
+    --status-questionable: #FCD34D;
+    --status-questionable-soft: #3A2E0A;
+    --focus: #60A5FA;
+    color-scheme: dark;
+  }
+}
+
+:root[data-theme="dark"] {
+  --surface-100: #0B1210;
+  --surface-200: #131C19;
+  --surface-300: #1C2723;
+  --line: #2A3833;
+  --line-strong: #66766F;
+  --ink: #EEF2F0;
+  --ink-muted: #A3B0AB;
+  --realm: #34D399;
+  --realm-soft: #0F3B2E;
+  --on-realm: #04140E;
+  --scoreboard: #123528;
+  --on-scoreboard: #FFFFFF;
+  --scoreboard-muted: #9FC3B5;
+  --crown: #FFC83D;
+  --on-crown: #0B1210;
+  --crown-soft: #3A2E0A;
+  --win: #60A5FA;
+  --win-soft: #142C4D;
+  --loss: #FB923C;
+  --loss-soft: #3D2210;
+  --status-out: #F87171;
+  --status-out-soft: #3F1A1A;
+  --status-questionable: #FCD34D;
+  --status-questionable-soft: #3A2E0A;
+  --focus: #60A5FA;
+  color-scheme: dark;
+}
